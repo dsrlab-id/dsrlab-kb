@@ -1,6 +1,6 @@
 # 🎓 Panduan Menulis Naskah Skripsi, Tesis, dan Disertasi
 
-Panduan ini merangkum praktik baik (*best practice*) yang sering muncul saat bimbingan di DSR Lab. Gunakan panduan ini sebagai pelengkap pedoman resmi universitas. Jika ada perbedaan, pedoman resmi universitas yang berlaku.
+Panduan ini merangkum *best practice* yang sering muncul saat bimbingan di DSR Lab. Gunakan panduan ini sebagai pelengkap pedoman resmi universitas. Jika ada perbedaan, pedoman resmi universitas yang berlaku.
 
 ## 📑 Daftar Isi
 

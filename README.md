@@ -6,8 +6,7 @@ Welcome to our lab! This repository serves as the central knowledge base for our
 
 1. [Doing Research and Writing a Manuscript](#-doing-research-and-writing-a-manuscript)
 2. [Writing Your Thesis Manuscript](#-writing-your-thesis-manuscript)
-3. [Past Theses Archive](#past-theses-archive)
-4. [Lab Tools & Best Practices](#lab-tools--best-practices)
+3. [Past Theses Archive](#-past-theses-archive)
 
 ## 📝 Doing Research and Writing a Manuscript
 
@@ -44,14 +43,6 @@ The guide explains how to keep a clear common thread (*benang merah*) between pr
 Reviewing past work is the best way to understand the expected scope and quality. Please visit our collection of earlier bachelor and master research manuscripts from the lab here:
 
 📂 **[Past Theses Collection (Google Drive)](https://drive.google.com/drive/folders/1YMBNG0TSSgtdOL0G9kNxf1Nqf1ndkQUJ).**
-
-## 🛠 Lab Tools & Best Practices
-
-- **Citation Management:** We recommend [Zotero/Mendeley]. [Link to setup guide].
-- **Data Management:** Please ensure all research data is backed up to [Platform] and raw data is never overwritten.
-- **Code:** If your project involves coding, read our [Code Best Practices](guides/coding_standards.md).
-- Plotter example. 3x4
-- Creating figures with AI.
 
 ---
 

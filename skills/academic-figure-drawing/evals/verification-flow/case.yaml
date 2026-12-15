@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: verification-flow
+expected_outcome: |
+  Figure bernomor 1-4, jalur aman hijau dan jalur blok merah, output counterexample/witness disebut, nama file SKILL.md ditulis monospace atau dalam kode, caption Fig. N. format IEEE.

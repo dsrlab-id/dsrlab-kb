@@ -41,7 +41,7 @@ The guide explains how to keep a clear common thread (*benang merah*) between pr
 
 ## 🎨 Drawing Paper Figures with AI
 
-Tips for using an AI agent (e.g., Claude Code) to draw paper figures such as architecture overviews, pipelines, and verification flows, following the style of IEEE/ACM research papers.
+An alternative to [PaperBanana](https://github.com/dwzhu-pku/PaperBanana) for drawing paper diagrams with AI: an AI agent (e.g., Claude Code) draws architecture overviews, pipelines, and verification flows in Figma, following the style of IEEE/ACM research papers. General rules for figures are in the [Paper Writing Guide](guides/paper_writing.md#12-figures-diagrams-and-captions).
 
 📖 **[AI Figure Drawing Guide](guides/ai_figure_drawing.md)** *(written in Bahasa Indonesia)*
 

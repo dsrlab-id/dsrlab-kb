@@ -1,12 +1,12 @@
 # 🎨 Membuat Gambar Paper dengan Bantuan AI
 
-Panduan ini berisi tips dan trik membuat figure untuk paper (diagram arsitektur, pipeline, alur verifikasi, dan sejenisnya) dengan bantuan *AI agent* seperti Claude Code. Intinya: agent tidak dibiarkan menggambar "sesuka hati", tetapi diarahkan oleh sebuah *skill* yang berisi aturan gaya figure paper riset, lalu menggambar di Figma dan memindahkan hasilnya ke Overleaf.
+Panduan ini menjelaskan satu cara membuat diagram paper (arsitektur, pipeline, alur verifikasi, dan sejenisnya) dengan bantuan *AI agent* seperti Claude Code. Cara ini adalah **alternatif dari [PaperBanana](https://github.com/dwzhu-pku/PaperBanana)**, *tool* berbasis AI yang sudah disebut di [Paper Writing Guide](paper_writing.md#12-figures-diagrams-and-captions).
 
-Panduan ini melengkapi bagian figure di [Paper Writing Guide](paper_writing.md#12-figures-diagrams-and-captions). Aturan umum tentang ukuran, caption, dan sumber gambar tetap berlaku.
+Aturan umum tentang figure (format vektor, ukuran font, *layout* satu/dua kolom, caption, dan sumber gambar) sudah dibahas di Paper Writing Guide dan tidak diulang di sini. Panduan ini hanya membahas **alur kerjanya**: agent diarahkan oleh *skill* berisi aturan gaya figure paper riset, menggambar di Figma, lalu memindahkan hasilnya ke Overleaf.
 
 ## 📑 Daftar Isi
 
-1. [Alur Kerja Singkat](#1-alur-kerja-singkat)
+1. [Alur Kerja Singkat dan Bedanya dengan PaperBanana](#1-alur-kerja-singkat-dan-bedanya-dengan-paperbanana)
 2. [Langkah 1: Pasang Skill `academic-figure-drawing`](#2-langkah-1-pasang-skill-academic-figure-drawing)
 3. [Langkah 2: Sambungkan Agent ke Figma MCP Server](#3-langkah-2-sambungkan-agent-ke-figma-mcp-server)
 4. [Langkah 3: Biarkan Agent Menggambar dan Memindahkan ke Overleaf](#4-langkah-3-biarkan-agent-menggambar-dan-memindahkan-ke-overleaf)
@@ -16,12 +16,29 @@ Panduan ini melengkapi bagian figure di [Paper Writing Guide](paper_writing.md#1
 
 ---
 
-## 1. Alur Kerja Singkat
+## 1. Alur Kerja Singkat dan Bedanya dengan PaperBanana
 
 ```
 Skill academic-figure-drawing  →  Agent menggambar di Figma (via MCP)
         →  Ekspor PDF vektor  →  Masuk ke proyek Overleaf  →  Cek & tuning ulang
 ```
+
+### Kapan memakai cara ini, kapan PaperBanana?
+
+[PaperBanana](https://github.com/dwzhu-pku/PaperBanana) adalah *framework multi-agent* (Retriever, Planner, Stylist, Visualizer, Critic) yang membuat ilustrasi akademik dari teks *method section* dan caption. Ia mengambil contoh figure dari kumpulan referensi (PaperBananaBench), lalu menggambar dengan **model generasi gambar** (via API Gemini atau OpenRouter). Cara di panduan ini mirip dalam satu hal, yaitu sama-sama berbasis referensi, tetapi hasil akhirnya berbeda:
+
+| | PaperBanana | Skill + Figma (panduan ini) |
+| --- | --- | --- |
+| Cara menggambar | Model generasi gambar menghasilkan gambar utuh | Agent menyusun kotak, panah, dan teks satu per satu di Figma |
+| Hasil | Gambar raster (PNG, resolusi 1K/2K/4K) | File Figma yang bisa diedit, diekspor sebagai PDF vektor |
+| Merevisi | Generate ulang, atau "Refine Image" yang mengedit gambar secara keseluruhan | Ubah bagian tertentu saja (geser kotak, ganti label, tambah padding), atau edit manual di Figma |
+| Referensi gaya | Kumpulan figure bawaan (PaperBananaBench, fokus ilmu komputer) | Paper yang Anda pilih dan baca sendiri, bisa ditambah kapan saja |
+| Kebutuhan | API key Gemini atau OpenRouter (berbayar sesuai pemakaian) | Agent (misalnya Claude Code) + akun Figma (ada limit MCP) |
+| Cocok untuk | Draf cepat, eksplorasi beberapa kandidat tata letak sekaligus | Figure final yang teksnya harus tajam dan konsisten dengan figure lain di paper |
+
+Keduanya bisa dipakai bersama: misalnya PaperBanana untuk menghasilkan beberapa kandidat tata letak, lalu kandidat terbaik dijadikan acuan bagi agent untuk menggambar ulang versi finalnya di Figma.
+
+### Kenapa Figma?
 
 Kenapa lewat Figma, bukan langsung LaTeX (TikZ) atau Mermaid? Dari pengalaman penulis, agent menghasilkan tata letak yang jauh lebih rapi ketika menggambar di Figma. Di TikZ, agent harus "menebak" koordinat tanpa melihat hasilnya, sehingga kotak sering bertumpuk dan panah menyilang. Mermaid lebih mudah, tetapi gayanya kaku dan tidak terlihat seperti figure paper. Di Figma, agent bisa mengambil *screenshot* hasil gambarnya sendiri lalu memperbaikinya.
 
@@ -127,11 +144,11 @@ Jika pengembangan Anda berguna untuk anggota lab lain, kirimkan *pull request* k
 
 ## 7. Daftar Periksa
 
+Daftar periksa umum untuk figure ada di [Paper Writing Guide](paper_writing.md#12-figures-diagrams-and-captions). Khusus alur kerja ini:
+
 - [ ] Skill `academic-figure-drawing` sudah terpasang dan dipakai agent.
-- [ ] Pesan figure bisa ditulis dalam satu kalimat.
-- [ ] Figure diekspor sebagai **PDF vektor** dengan ukuran frame sesuai lebar target.
+- [ ] Pesan figure bisa ditulis dalam satu kalimat sebelum agent mulai menggambar.
+- [ ] Frame Figma seukuran lebar cetak target, dan figure diekspor sebagai PDF (bukan PNG).
 - [ ] Figure sudah dilihat di PDF Overleaf, bukan hanya di Figma.
 - [ ] Tidak ada sisi yang mepet ke border, teks yang keluar kotak, atau panah yang bertumpuk.
-- [ ] Teks di figure tetap terbaca (≥ 7 pt) pada ukuran cetak.
-- [ ] Palet, bentuk, dan istilah konsisten dengan figure lain dan teks paper.
-- [ ] Caption ditulis di `\caption{}`, bukan di dalam gambar, dan bisa dipahami tanpa membaca teks utama.
+- [ ] Palet dan bentuk konsisten dengan figure lain di paper.

@@ -250,7 +250,7 @@ Choose metrics that match your claims. If you claim your system is efficient, me
 
 ### Tools
 
-- **Diagrams:** [draw.io](https://www.drawio.com/), [Inkscape](https://inkscape.org/), or TikZ (LaTeX), or use this AI-based tool: [https://github.com/dwzhu-pku/PaperBanana](https://github.com/dwzhu-pku/PaperBanana).
+- **Diagrams:** [draw.io](https://www.drawio.com/), [Inkscape](https://inkscape.org/), or TikZ (LaTeX), or use an AI-based tool such as [PaperBanana](https://github.com/dwzhu-pku/PaperBanana). As an alternative, see our [AI Figure Drawing Guide](ai_figure_drawing.md), where an AI agent draws the diagram in Figma using our `academic-figure-drawing` skill.
 - **Plots:** Python (matplotlib, seaborn) or similar. For combining Python plots with Inkscape, see [inkscape_python_figures](https://github.com/otvam/inkscape_python_figures).
 
 ### Layout in double-column papers

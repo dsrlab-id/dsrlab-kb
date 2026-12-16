@@ -6,7 +6,8 @@ Welcome to our lab! This repository serves as the central knowledge base for our
 
 1. [Doing Research and Writing a Manuscript](#-doing-research-and-writing-a-manuscript)
 2. [Writing Your Thesis Manuscript](#-writing-your-thesis-manuscript)
-3. [Past Theses Archive](#-past-theses-archive)
+3. [Drawing Paper Figures with AI](#-drawing-paper-figures-with-ai)
+4. [Past Theses Archive](#-past-theses-archive)
 
 ## 📝 Doing Research and Writing a Manuscript
 
@@ -37,6 +38,14 @@ Best practices for writing a bachelor thesis (*skripsi*), master thesis (*tesis*
 📖 **[Thesis Writing Guide](guides/thesis_writing.md)** *(written in Bahasa Indonesia)*
 
 The guide explains how to keep a clear common thread (*benang merah*) between problem statements, objectives, and conclusions. It also covers writing problem statements,  conclusions and future work. It ends with **a checklist to go through before you submit**.
+
+## 🎨 Drawing Paper Figures with AI
+
+An alternative to [PaperBanana](https://github.com/dwzhu-pku/PaperBanana) for drawing paper diagrams with AI: an AI agent (e.g., Claude Code) draws architecture overviews, pipelines, and verification flows in Figma, following the style of IEEE/ACM research papers. General rules for figures are in the [Paper Writing Guide](guides/paper_writing.md#12-figures-diagrams-and-captions).
+
+📖 **[AI Figure Drawing Guide](guides/ai_figure_drawing.md)** *(written in Bahasa Indonesia)*
+
+The guide shows how to install the [`academic-figure-drawing`](skills/academic-figure-drawing/) skill, connect the agent to the Figma MCP server, let the agent draw in Figma and move the figure into Overleaf, and why you should always check and re-tune the result. It also explains how the skill was built from a survey of about 20 reference papers, and how you can extend it by asking the agent to copy figure styles from papers you read.
 
 ## 📚 Past Theses Archive
 

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: slide-governance-layers
+expected_outcome: |
+  SVG 1280x720, lima pilar tampil sebagai layer/band terpisah di atas core reasoning, font utama minimal 14pt setara (sekitar 18px+), jumlah teks ringkas, tidak ada caption IEEE karena ini slide.

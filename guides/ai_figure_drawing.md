@@ -127,7 +127,7 @@ Skill `academic-figure-drawing` tidak ditulis dari nol berdasarkan selera, tetap
 
 ### Mengembangkan skill sesuai kebutuhan Anda
 
-Skill ini **tidak final** dan bisa dikembangkan sesuka hati. Gaya figure yang ada sekarang hanya mencerminkan paper yang dibaca penulis (agent security, verifikasi, ZK). Jika Anda membaca paper lain yang figure-nya bagus, minta agent meniru gayanya dan menambahkannya ke skill. Contoh permintaan:
+Skill ini **tidak final** dan bisa dikembangkan sesuai kebutuhan. Gaya figure yang ada sekarang hanya mencerminkan paper yang dibaca penulis (agent security, verifikasi, ZK). Jika Anda membaca paper lain yang figure-nya bagus, minta agent meniru gayanya dan menambahkannya ke skill. Contoh permintaan:
 
 > *"Baca figure di paper ini (lampirkan PDF), catat gaya diagramnya (palet, bentuk kotak, panah, ikon, caption), lalu tambahkan ke `references/literature-survey.md` dan perbarui aturan di `SKILL.md` jika ada pola baru."*
 
